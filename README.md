@@ -26,10 +26,24 @@ moves around the room.
 
 ![Balloon Tracking Camera simulator](https://raw.githubusercontent.com/manavv5647-rgb/balloon-tracking-camera/main/docs/images/simulator.png)
 
+### [⚖️ Balance Bot](https://github.com/manavv5647-rgb/balance-bot)
+
+An open-source two-wheeled self-balancing robot for Arduino, with a physics
+simulator. The same balance code runs on the robot, in the simulator and in the tests.
+
+- **Control:** complementary filter + PID + a speed loop that works without wheel encoders
+- **Simulator:** wheeled inverted pendulum with motor lag, dead zone and a noisy sensor
+- **Tools:** live tuning over USB, live graphs, settings saved to EEPROM
+- **Tested:** 107 firmware checks (incl. 9 simulated robots) and 48 Python tests
+- Contributions welcome: see the ideas list in the README
+
+![Balance Bot simulation](https://raw.githubusercontent.com/manavv5647-rgb/balance-bot/main/docs/images/simulation.png)
+
 ## 🌱 Right now
 
 - Building and tuning the balloon camera hardware
-- Learning more about computer vision and embedded systems
+- Building the balance bot and comparing it with the simulator
+- Learning more about computer vision, control systems and embedded systems
 
 ---
 
